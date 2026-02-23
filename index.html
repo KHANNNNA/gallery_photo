@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Photo Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body onload="initGallery()">
+
+<h1>My Photo Gallery</h1>
+<h2>Nature Collection</h2>
+
+<div class="gallery">
+
+    <figure>
+        <img src="images/img1.jpg" alt="Mountain landscape" 
+             onmouseover="showCaption(this)"
+             onmouseleave="hideCaption(this)"
+             onfocus="showCaption(this)"
+             onblur="hideCaption(this)"
+             tabindex="0">
+
+        <figcaption class="caption">Mountain Landscape</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/img2.jpg" alt="Forest road"
+             onmouseover="showCaption(this)"
+             onmouseleave="hideCaption(this)"
+             onfocus="showCaption(this)"
+             onblur="hideCaption(this)"
+             tabindex="0">
+
+        <figcaption class="caption">Forest Road</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/img3.jpg" alt="Ocean view"
+             onmouseover="showCaption(this)"
+             onmouseleave="hideCaption(this)"
+             onfocus="showCaption(this)"
+             onblur="hideCaption(this)"
+             tabindex="0">
+
+        <figcaption class="caption">Ocean View</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/img4.jpg" alt="Sunset sky"
+             onmouseover="showCaption(this)"
+             onmouseleave="hideCaption(this)"
+             onfocus="showCaption(this)"
+             onblur="hideCaption(this)"
+             tabindex="0">
+
+        <figcaption class="caption">Sunset Sky</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/img5.jpg" alt="Waterfall"
+             onmouseover="showCaption(this)"
+             onmouseleave="hideCaption(this)"
+             onfocus="showCaption(this)"
+             onblur="hideCaption(this)"
+             tabindex="0">
+
+        <figcaption class="caption">Waterfall</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/img6.jpg" alt="Snow mountains"
+             onmouseover="showCaption(this)"
+             onmouseleave="hideCaption(this)"
+             onfocus="showCaption(this)"
+             onblur="hideCaption(this)"
+             tabindex="0">
+
+        <figcaption class="caption">Snow Mountains</figcaption>
+    </figure>
+
+</div>
+
+</body>
+</html>
